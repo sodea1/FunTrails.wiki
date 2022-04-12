@@ -1,3 +1,3 @@
 Welcome to the FunTrails wiki!
 
-[MVP List][#mvp-list]
+[MVP List](#mvp-list)
