@@ -1,5 +1,7 @@
 Welcome to the FunTrails wiki!
 
+# FunTrails Design Documents
+
 * [MVP List](https://github.com/sodea1/FunTrails/wiki/MVP-List)
 * [Database Schema](https://github.com/sodea1/FunTrails/wiki/Database-Schema)
 * [Sample State](https://github.com/sodea1/FunTrails/wiki/Sample-State)
