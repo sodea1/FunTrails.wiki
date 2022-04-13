@@ -6,6 +6,7 @@
 * Users can log in or sign up.
 * Invalid log in attempts display descriptive error messages
 * Users can search trails or parks regardless of log in status
+* Logout option in top right corner once logged in
 
 ## 3. Trail Page (2 days) - READ 
 * User can view photos of, get directions to, and share the trail via icon menu displayed underneath trail title.
@@ -19,6 +20,7 @@
 
 ## 5. User Profile Page (2 days) - CREATE, READ, UPDATE, DESTROY
 * User can upload profile picture, edit information or delete account
+* User can access profile via top right profile icon dropdown list on hover
 
 ## 6. Search - (1 day)
 * User can search for trails and select a trail to display a specific trail's page
