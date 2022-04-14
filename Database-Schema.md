@@ -1,1 +1,62 @@
 # Database Schema
+
+# Database Schema
+
+## `users`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `email`           | string    | not null, indexed, unique |
+| `first_name`      | string    | not null, indexed, unique |         
+| `last_name`       | string    | not null                  |
+| `bio`             | text      |                           |
+| `password_digest` | string    | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
+
++ index on `email, unique: true`
++ index on `session_token, unique: true`
++ `has_many reviews`
+  
+## `trails`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `longitude`          | integer   | not null                       |
+| `latitude`           | integer   | not null                       |
+| `length`             | integer   | not null                       |
+| `difficulty_level`   | string    | not null                       |
+| `elevation_gain`     | integer   | not null                       |
+| `route_type`         | string    | not null                       |
+| `estimated_time`     | string    | not null                       |
+| `description`        | text      | not null                       |
+| `country`            | string    | not null                       |
+| `city`               | string    | not null                       |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+  
+## `reviews`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `trail_id`        | integer   | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ `user_id` references `users`  
++ `trail_id` references `trails`
++ index on `[:trail_id, :user_id], unique: true`
++ `belongs_to trail`
++ `belongs_to user`
+
+## `photos`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `trail_id`        | integer   | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+
++ index on `trail_id` 
