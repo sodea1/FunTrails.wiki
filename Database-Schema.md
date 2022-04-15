@@ -43,7 +43,7 @@
 | `rating`          | integer   | not null                       | 
 | `description`     | text      | not null                       | 
 | `trail_attribute` | string    | not null                       |             
-| `date`            | date      | not null                       |             
+| `date_hiked`      | date      | not null                       |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
