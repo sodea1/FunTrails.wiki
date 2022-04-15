@@ -41,8 +41,8 @@
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `trail_id`        | integer   | not null, indexed, foreign key |
 | `rating`          | integer   | not null                       | 
-| `description`     | integer   | not null                       | 
-| `trail_attribute` | integer   | not null                       |             
+| `description`     | text      | not null                       | 
+| `trail_attribute` | string    | not null                       |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
