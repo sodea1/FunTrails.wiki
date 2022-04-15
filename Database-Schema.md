@@ -29,7 +29,7 @@
 | `route_type`         | string    | not null                       |
 | `estimated_time`     | string    | not null                       |
 | `description`        | text      | not null                       |
-| `state`              | string    | not null                       |
+| `country`            | string    | not null                       |
 | `city`               | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
@@ -43,6 +43,7 @@
 | `rating`          | integer   | not null                       | 
 | `description`     | text      | not null                       | 
 | `trail_attribute` | string    | not null                       |             
+| `date`            | date      | not null                       |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
