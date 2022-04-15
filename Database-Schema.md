@@ -42,7 +42,7 @@
 | `trail_id`        | integer   | not null, indexed, foreign key |
 | `rating`          | integer   | not null                       | 
 | `description`     | text      | not null                       | 
-| `trail_attribute` | string    | not null                       |             
+| `tag`             | string    | not null                       |             
 | `date_hiked`      | date      | not null                       |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
