@@ -4,7 +4,7 @@
 * /signup
 
 * /
-> ** Splash
+> * Splash
 > * Search bar, recommended trails
 * /trail/:id
 > * Single trail page
