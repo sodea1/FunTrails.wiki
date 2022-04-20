@@ -41,13 +41,14 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
+| `name`               | string    | not null                       |
 | `longitude`          | integer   | not null                       |
 | `latitude`           | integer   | not null                       |
 | `acreage `.          | integer   | not null                       |
 | `contact`            | string    | not null                       |
 | `description`        | text      | not null                       |
 | `country`            | string    | not null                       |
-| `state`               | string    | not null                       |
+| `state`              | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 + `has_many trails`
