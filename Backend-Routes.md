@@ -20,5 +20,5 @@
 + `GET /api/trails/:id` - returns trail
 
 ### `parks`
-+ `GET /api/parks` - returns relevant trails (filtered by `data`/`params`)
-+ `GET /api/parks/:id` - returns trail
++ `GET /api/parks` - returns relevant parks (filtered by `data`/`params`)
++ `GET /api/parks/:id` - returns park
