@@ -31,9 +31,24 @@
 | `description`        | text      | not null                       |
 | `country`            | string    | not null                       |
 | `city`               | string    | not null                       |
+| `park_id`            | integer    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
   
+## `parks`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `longitude`          | integer   | not null                       |
+| `latitude`           | integer   | not null                       |
+| `acreage `.          | integer   | not null                       |
+| `contact`            | string    | not null                       |
+| `description`        | text      | not null                       |
+| `country`            | string    | not null                       |
+| `city`               | string    | not null                       |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
+
 ## `reviews`
 | column name       | data type | details                        |
 |:------------------|:---------:|:-------------------------------|
