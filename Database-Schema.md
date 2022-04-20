@@ -22,7 +22,7 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `name`               | string    | not null                       |
+| `t_name`             | string    | not null                       |
 | `longitude`          | float     | not null                       |
 | `latitude`           | float     | not null                       |
 | `length`             | integer   | not null                       |
@@ -37,14 +37,14 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 + `belongs_to park`
-+ index on `name, unique: true`
++ index on `t_name, unique: true`
 + index on `park_id, unique: true`
   
 ## `parks`
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `name`               | string    | not null                       |
+| `p_name`             | string    | not null, indexed              |
 | `longitude`          | float     | not null                       |
 | `latitude`           | float     | not null                       |
 | `acreage `.          | integer   | not null                       |
@@ -55,7 +55,7 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 + `has_many trails`
-
++ index on `p_name, unique: true`
 
 ## `reviews`
 | column name       | data type | details                        |
