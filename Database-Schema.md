@@ -22,8 +22,8 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `longitude`          | integer   | not null                       |
-| `latitude`           | integer   | not null                       |
+| `longitude`          | float     | not null                       |
+| `latitude`           | float     | not null                       |
 | `length`             | integer   | not null                       |
 | `difficulty_level`   | string    | not null                       |
 | `elevation_gain`     | integer   | not null                       |
@@ -42,8 +42,8 @@
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
 | `name`               | string    | not null                       |
-| `longitude`          | integer   | not null                       |
-| `latitude`           | integer   | not null                       |
+| `longitude`          | float     | not null                       |
+| `latitude`           | float     | not null                       |
 | `acreage `.          | integer   | not null                       |
 | `contact`            | string    | not null                       |
 | `description`        | text      | not null                       |
