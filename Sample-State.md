@@ -1,5 +1,4 @@
 # Sample State
-
   ```js
 {
   entities: {
@@ -79,6 +78,7 @@
            userId: 11,
            trail_id: 4,
            rating: 4.2,
+           tag: "Hiking",
            description: "I love this trail. Wonderful views.",
            date_hiked: 2021-12-12
         },
@@ -87,6 +87,7 @@
           userId: 1,
           trail_id: 2,
           rating: 5.0,
+          tag: "Dog-friendly",
           description: "I love hiking on this trail. It is a lovely time with my dog.",
           date_hiked: 2020-08-23
       }
@@ -94,7 +95,8 @@
     photos: {
       3: {
         id: 3,
-        trail_id: 7
+        trail_id: 7,
+        user_id: 22
       }
     }
   },
