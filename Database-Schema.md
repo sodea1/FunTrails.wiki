@@ -93,3 +93,4 @@
 + index on `trail_id` 
 + index on `user_id` 
 + `belongs_to trail`
++ `belongs_to user`
