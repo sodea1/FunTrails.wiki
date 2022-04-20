@@ -33,11 +33,12 @@
 | `description`        | text      | not null                       |
 | `country`            | string    | not null                       |
 | `city`               | string    | not null                       |
-| `park_id`            | integer   | not null                       |
+| `park_id`            | integer   | not null, indexed, foreign key |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 + `belongs_to park`
 + index on `name, unique: true`
++ index on `park_id, unique: true`
   
 ## `parks`
 | column name          | data type | details                        |
@@ -54,7 +55,7 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 + `has_many trails`
-+ index on `park_id, unique: true`
+
 
 ## `reviews`
 | column name       | data type | details                        |
