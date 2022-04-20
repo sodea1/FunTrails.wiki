@@ -47,7 +47,7 @@
 | `contact`            | string    | not null                       |
 | `description`        | text      | not null                       |
 | `country`            | string    | not null                       |
-| `city`               | string    | not null                       |
+| `state`               | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 + `has_many trails`
