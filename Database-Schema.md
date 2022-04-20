@@ -37,6 +37,7 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 + `belongs_to park`
++ `has_many photos`
 + index on `t_name, unique: true`
 + index on `park_id, unique: true`
   
@@ -55,6 +56,7 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 + `has_many trails`
++ `has_many photos through trails`
 + index on `p_name, unique: true`
 
 ## `reviews`
@@ -81,11 +83,10 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `trail_id`        | integer   | not null, indexed, foreign key |
-| `park_id`         | integer   | not null, indexed, foreign key |
 | `user_id`         | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + index on `trail_id` 
-+ index on `park_id` 
 + index on `user_id` 
++ `belongs_to trail`
