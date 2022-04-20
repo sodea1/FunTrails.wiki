@@ -65,6 +65,7 @@
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `trail_id`        | integer   | not null, indexed, foreign key |
+| `photo_id`        | integer   | not null, indexed, foreign key |
 | `rating`          | integer   | not null                       | 
 | `description`     | text      | not null                       | 
 | `tag`             | string    | not null                       |             
@@ -75,8 +76,10 @@
 + `user_id` references `users`  
 + `trail_id` references `trails`
 + index on `[:trail_id, :user_id], unique: true`
++ index on `:photo_id, unique: true`
 + `belongs_to trail`
 + `belongs_to user`
++ `has_many photos`
 
 ## `photos`
 | column name       | data type | details                        |
