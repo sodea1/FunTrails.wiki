@@ -8,7 +8,7 @@
 * Users can search trails or parks regardless of log in status
 * Logout option in top right corner once logged in
 
-## 3. Trail Page (2 days) - READ 
+## 3. Trail Page (4 days) - READ 
 * User can view photos of, get directions to, and share the trail via icon menu displayed underneath trail title.
 * Displays trail information including difficulty level, description, length, elevation & route type attributes
 * Right sidebar contains mini-map view of trail along with 'Nearby Trails'
@@ -20,7 +20,7 @@
 * Review modal prompts user to select 1-5 star rating and leave a comment in order to successfully post a review
 * Reviews are listed below general trail information sorted by recency
 
-## 5. Parks (2 days) - Read
+## 5. Parks (3 days) - Read
 * User can view park information (i.e. acreage, number of reviews, etc)
 * Photos and minimap displayed on page
 * Top trails within that park are listed below park information. User can navigate to trail pages on click.
