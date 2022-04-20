@@ -22,7 +22,7 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `t_name`             | string    | not null                       |
+| `t_name`             | string    | not null, indexed              |
 | `longitude`          | float     | not null                       |
 | `latitude`           | float     | not null                       |
 | `length`             | integer   | not null                       |
