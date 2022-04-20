@@ -21,7 +21,9 @@
 * Reviews are listed below general trail information sorted by recency
 
 ## 5. Parks (2 days) - Read
-* 
+* User can view park information (i.e. acreage, number of reviews, etc)
+* Photos and minimap displayed on page
+* Top trails within that park are listed below park information. User can navigate to trail pages on click.
 
 ## 6. Search - (1 day)
 * User can search for trails and select a trail to display a specific trail's page
