@@ -36,6 +36,7 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 + `belongs_to park`
+
   
 ## `parks`
 | column name          | data type | details                        |
@@ -52,6 +53,7 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 + `has_many trails`
++ index on `park_id, unique: true`
 
 ## `reviews`
 | column name       | data type | details                        |
