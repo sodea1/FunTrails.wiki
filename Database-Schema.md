@@ -16,6 +16,7 @@
 + index on `email, unique: true`
 + index on `session_token, unique: true`
 + `has_many reviews`
++ `has_many photos`
   
 ## `trails`
 | column name          | data type | details                        |
@@ -75,9 +76,11 @@
 |:------------------|:---------:|:-------------------------------|
 | `id`              | integer   | not null, primary key          |
 | `trail_id`        | integer   | not null, indexed, foreign key |
-| `park_id`         | integer   | not null, indexed, foreign key |             
+| `park_id`         | integer   | not null, indexed, foreign key |
+| `user_id`         | integer   | not null, indexed, foreign key |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
 + index on `trail_id` 
 + index on `park_id` 
++ index on `user_id` 
