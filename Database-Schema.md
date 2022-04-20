@@ -22,6 +22,7 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
+| `name`               | string    | not null                       |
 | `longitude`          | float     | not null                       |
 | `latitude`           | float     | not null                       |
 | `length`             | integer   | not null                       |
@@ -36,7 +37,7 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 + `belongs_to park`
-
++ index on `name, unique: true`
   
 ## `parks`
 | column name          | data type | details                        |
