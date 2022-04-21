@@ -22,3 +22,9 @@
 ### `parks`
 + `GET /api/parks` - returns relevant parks (filtered by `data`/`params`)
 + `GET /api/parks/:id` - returns park
+
+### `photos`
++ `GET /api/trails/:trail_id/photos` - returns photos for a specific trail
+
+### `reviews`
++ `GET /api/trails/:trail_id/reviews` - returns reviews for a specific trail
