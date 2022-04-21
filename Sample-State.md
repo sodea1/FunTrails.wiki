@@ -8,7 +8,7 @@
         email: "billykimba@gmail.com",
         first_name: "Billy",
         last_name: "Kimba",
-        bio: "I'm Billy Kimba! I own the racetracks, and you fixed one of em!"
+        bio: "I love hiking with my dog"
       },
       2: {
         id: 2,
@@ -96,7 +96,8 @@
       3: {
         id: 3,
         trail_id: 7,
-        user_id: 22
+        user_id: 22,
+        address: 'sample_photo.png'
       }
     }
   },
