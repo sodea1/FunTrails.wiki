@@ -65,7 +65,7 @@
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `trail_id`        | integer   | not null, indexed, foreign key |
-| `photo_id`        | integer   | not null, indexed, foreign key |
+| `photo_id`        | integer   | not null                       |
 | `rating`          | integer   | not null                       | 
 | `description`     | text      | not null                       | 
 | `tag`             | string    | not null                       |             
