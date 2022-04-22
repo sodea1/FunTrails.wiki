@@ -17,11 +17,11 @@
 
 ### `trails`
 + `GET /api/trails` - returns relevant trails (filtered by `data`/`params`)
-+ `GET /api/trails?id=1` - returns trail
++ `GET /api/trails?name=ha-giang` - returns trail
 
 ### `parks`
 + `GET /api/parks` - returns relevant parks (filtered by `data`/`params`)
-+ `GET /api/parks?id=1` - returns park
++ `GET /api/parks?name=yosemite-national-park` - returns park
 
 ### `photos`
 + `GET /api/trails/:trail_id/photos` - returns photos for a specific trail
