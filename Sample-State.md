@@ -108,6 +108,6 @@
     login: ["Incorrect username or password."],
     user: ["Password length minimum 6 characters"]
   },
-  session: { currentUserId: 11 }
+  session: { currUserId: 11 }
 }
 ```
