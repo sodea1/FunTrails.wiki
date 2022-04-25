@@ -33,7 +33,7 @@
 | `description`        | text      | not null                       |
 | `country`            | string    | not null                       |
 | `city`               | string    | not null                       |
-| `park_id`            | integer   | not null, indexed, foreign key |
+| `park_id`            | integer   | not null foreign key           |
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 + `belongs_to park`
