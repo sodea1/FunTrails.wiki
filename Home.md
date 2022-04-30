@@ -4,7 +4,7 @@ Welcome to the FunTrails wiki!
 
 FunTrails is a clone of AllTrails, a web application for lovers of the outdoors that provides access to trail and park information across the globe.
 
-[Live Link](https://fun-trails.herokuapp.com/#/)
+Live Link: [Fun Trails](https://fun-trails.herokuapp.com/#/)
 
 * [MVP List](https://github.com/sodea1/FunTrails/wiki/MVP-List)
 * [Database Schema](https://github.com/sodea1/FunTrails/wiki/Database-Schema)
