@@ -57,6 +57,7 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 + `has_many trails`
++ `has_many reviews through trails`
 + `has_many photos through trails`
 + index on `p_name, unique: true`
 
