@@ -49,7 +49,7 @@
 | `p_name`             | string    | not null, indexed              |
 | `longitude`          | float     | not null                       |
 | `latitude`           | float     | not null                       |
-| `acreage `.          | string    | not null                       |
+| `acreage `.          | integer   | not null                       |
 | `contact`            | string    | not null                       |
 | `description`        | text      | not null                       |
 | `country`            | string    | not null                       |
